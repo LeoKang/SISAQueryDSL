@@ -28,8 +28,8 @@ public class QueryDslApplication implements ApplicationRunner {
                 .description("애플의 스마트 와치").build();
 
         var product3 = Product.builder()
-                .title("새오미 와치")
-                .description("새오미의 스마트 와치").build();
+                .title("샤오미 와치")
+                .description("샤오미의 스마트 와치").build();
 
         var product4 = Product.builder()
                 .title("캠퍼스 와치")
