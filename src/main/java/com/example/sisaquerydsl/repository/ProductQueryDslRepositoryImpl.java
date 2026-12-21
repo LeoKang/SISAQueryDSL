@@ -7,6 +7,8 @@ import org.springframework.stereotype.Repository;
 
 import java.util.List;
 
+import static com.example.sisaquerydsl.model.QProduct.product;
+
 @Repository
 @RequiredArgsConstructor
 public class ProductQueryDslRepositoryImpl implements ProductQueryDslRepository {
@@ -15,7 +17,7 @@ public class ProductQueryDslRepositoryImpl implements ProductQueryDslRepository 
     @Override
     public List<Product> queryByKeyword(String keyword, SearchType searchType, long offset, long limit) {
 
-//        var query = jpaQueryFactory.selectFrom(product);
+        var query = jpaQueryFactory.selectFrom(product);
 
         return List.of();
     }
